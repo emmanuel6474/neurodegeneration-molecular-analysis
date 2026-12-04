@@ -1,0 +1,13 @@
+{
+  "bindings_regions_rows": 291989,
+  "bindings_regions_binary": 196584,
+  "ptms_rows": 10113,
+  "ptms_binary": 5321,
+  "mutations_rows": 86630,
+  "mutations_binary": 57967,
+  "ambiguous_partner_effects": 768,
+  "profiles": 17859,
+  "reference_nodes": 12799,
+  "reference_edges": 67088,
+  "annotations": 192084
+}

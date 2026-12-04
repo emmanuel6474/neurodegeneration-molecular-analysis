@@ -1,0 +1,39 @@
+[
+  {
+    "terminal_target": 0.0,
+    "sequence": [
+      3
+    ],
+    "worst_reduction": 0.0,
+    "states": 6
+  },
+  {
+    "terminal_target": 0.9,
+    "sequence": [
+      3,
+      1
+    ],
+    "worst_reduction": 0.09999999999999998,
+    "states": 7
+  },
+  {
+    "terminal_target": 0.95,
+    "sequence": [
+      3,
+      1,
+      2
+    ],
+    "worst_reduction": 0.4397942790858249,
+    "states": 7
+  },
+  {
+    "terminal_target": 0.975,
+    "sequence": [
+      3,
+      1,
+      2
+    ],
+    "worst_reduction": 0.4522823431452523,
+    "states": 7
+  }
+]

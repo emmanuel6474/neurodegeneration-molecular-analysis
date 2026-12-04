@@ -1,0 +1,32 @@
+[
+  {
+    "id": 2431,
+    "study": "24658140",
+    "protein": "EGFR",
+    "variant": "L858R",
+    "effects": {
+      "APP": "up",
+      "MAPT": "up"
+    }
+  },
+  {
+    "id": 4400,
+    "study": "32814053",
+    "protein": "FUS",
+    "variant": "R521C",
+    "effects": {
+      "TARDBP": "loss",
+      "GSK3B": "loss"
+    }
+  },
+  {
+    "id": 3616,
+    "study": "35512704",
+    "protein": "BRAF",
+    "variant": "V600E",
+    "effects": {
+      "GSK3B": "gain",
+      "MAPK3": "loss"
+    }
+  }
+]

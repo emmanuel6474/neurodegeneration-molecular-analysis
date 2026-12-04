@@ -1,0 +1,600 @@
+[
+  {
+    "path": [
+      "Q16650",
+      "O14936",
+      "P10636"
+    ],
+    "symbols": [
+      "TBR1",
+      "CASK",
+      "MAPT"
+    ],
+    "evidence": [
+      [
+        {
+          "kind": "binding",
+          "protein": "Q16650",
+          "partner": "O14936",
+          "lo": 398,
+          "hi": 682,
+          "study": "11377421",
+          "feature": "EBI-1216798",
+          "type": "psi-mi:\"MI:0442\"(sufficient binding region)"
+        },
+        {
+          "kind": "binding",
+          "protein": "O14936",
+          "partner": "Q16650",
+          "lo": 706,
+          "hi": 903,
+          "study": "11377421",
+          "feature": "EBI-1216783",
+          "type": "psi-mi:\"MI:0442\"(sufficient binding region)"
+        }
+      ],
+      [
+        {
+          "kind": "binding",
+          "protein": "P10636",
+          "partner": "O14936",
+          "lo": 717,
+          "hi": 731,
+          "study": "39009827",
+          "feature": "EBI-54804266",
+          "type": "psi-mi:\"MI:0442\"(sufficient binding region)"
+        },
+        {
+          "kind": "binding",
+          "protein": "O14936",
+          "partner": "P10636",
+          "lo": 12,
+          "hi": 276,
+          "study": "39009827",
+          "feature": "EBI-54804275",
+          "type": "psi-mi:\"MI:0442\"(sufficient binding region)"
+        }
+      ]
+    ]
+  },
+  {
+    "path": [
+      "Q16650",
+      "O15409",
+      "P27361"
+    ],
+    "symbols": [
+      "TBR1",
+      "FOXP2",
+      "MAPK3"
+    ],
+    "evidence": [
+      [
+        {
+          "kind": "binding",
+          "protein": "O15409",
+          "partner": "Q16650",
+          "lo": 122,
+          "hi": 382,
+          "study": "21653829",
+          "feature": "EBI-26509745",
+          "type": "psi-mi:\"MI:0442\"(sufficient binding region)"
+        },
+        {
+          "kind": "binding",
+          "protein": "Q16650",
+          "partner": "O15409-1",
+          "lo": 1,
+          "hi": 394,
+          "study": "25232744",
+          "feature": "EBI-16595211",
+          "type": "psi-mi:\"MI:0442\"(sufficient binding region)"
+        }
+      ],
+      [
+        {
+          "kind": "binding",
+          "protein": "O15409",
+          "partner": "P27361",
+          "lo": 93,
+          "hi": 715,
+          "study": "24722188",
+          "feature": "EBI-21250072",
+          "type": "psi-mi:\"MI:0442\"(sufficient binding region)"
+        },
+        {
+          "kind": "binding",
+          "protein": "O15409",
+          "partner": "P27361",
+          "lo": 93,
+          "hi": 715,
+          "study": "24722188",
+          "feature": "EBI-21252846",
+          "type": "psi-mi:\"MI:0442\"(sufficient binding region)"
+        }
+      ]
+    ]
+  },
+  {
+    "path": [
+      "Q92876",
+      "P02675",
+      "P05067"
+    ],
+    "symbols": [
+      "KLK6",
+      "FGB",
+      "APP"
+    ],
+    "evidence": [
+      [
+        {
+          "kind": "binding",
+          "protein": "Q92876",
+          "partner": "P02675",
+          "lo": 17,
+          "hi": 244,
+          "study": "12878203",
+          "feature": "EBI-2432378",
+          "type": "psi-mi:\"MI:0442\"(sufficient binding region)"
+        }
+      ],
+      [
+        {
+          "kind": "binding",
+          "protein": "P02675",
+          "partner": "P05067-PRO_0000000092",
+          "lo": 396,
+          "hi": 444,
+          "study": "21098282",
+          "feature": "EBI-15893518",
+          "type": "psi-mi:\"MI:0442\"(sufficient binding region)"
+        }
+      ]
+    ]
+  },
+  {
+    "path": [
+      "Q92876",
+      "P05067",
+      "P10636"
+    ],
+    "symbols": [
+      "KLK6",
+      "APP",
+      "MAPT"
+    ],
+    "evidence": [
+      [
+        {
+          "kind": "binding",
+          "protein": "Q92876",
+          "partner": "P05067-PRO_0000000092",
+          "lo": 17,
+          "hi": 244,
+          "study": "12878203",
+          "feature": "EBI-2432338",
+          "type": "psi-mi:\"MI:0442\"(sufficient binding region)"
+        },
+        {
+          "kind": "ptm",
+          "protein": "P05067-PRO_0000000092",
+          "partner": "Q92876",
+          "lo": 16,
+          "hi": 17,
+          "study": "12878203",
+          "feature": "EBI-67105232",
+          "type": "psi-mi:\"MI:2435\"(polypeptide cleavage site)"
+        },
+        {
+          "kind": "ptm",
+          "protein": "P05067-PRO_0000000092",
+          "partner": "Q92876",
+          "lo": 5,
+          "hi": 6,
+          "study": "12878203",
+          "feature": "EBI-2432343",
+          "type": "psi-mi:\"MI:2435\"(polypeptide cleavage site)"
+        }
+      ],
+      [
+        {
+          "kind": "binding",
+          "protein": "P10636-8",
+          "partner": "P05067",
+          "lo": 365,
+          "hi": 379,
+          "study": "16446437",
+          "feature": "EBI-2112103",
+          "type": "psi-mi:\"MI:0442\"(sufficient binding region)"
+        },
+        {
+          "kind": "binding",
+          "protein": "P10636-8",
+          "partner": "P05067",
+          "lo": 357,
+          "hi": 371,
+          "study": "16446437",
+          "feature": "EBI-2112101",
+          "type": "psi-mi:\"MI:0442\"(sufficient binding region)"
+        },
+        {
+          "kind": "binding",
+          "protein": "P10636-8",
+          "partner": "P05067",
+          "lo": 393,
+          "hi": 407,
+          "study": "16446437",
+          "feature": "EBI-2112107",
+          "type": "psi-mi:\"MI:0442\"(sufficient binding region)"
+        },
+        {
+          "kind": "binding",
+          "protein": "P10636-8",
+          "partner": "P05067",
+          "lo": 369,
+          "hi": 383,
+          "study": "16446437",
+          "feature": "EBI-2112105",
+          "type": "psi-mi:\"MI:0442\"(sufficient binding region)"
+        },
+        {
+          "kind": "binding",
+          "protein": "P05067",
+          "partner": "P10636-8",
+          "lo": 672,
+          "hi": 713,
+          "study": "16446437",
+          "feature": "EBI-2112004",
+          "type": "psi-mi:\"MI:0442\"(sufficient binding region)"
+        },
+        {
+          "kind": "binding",
+          "protein": "P10636-8",
+          "partner": "P05067",
+          "lo": 129,
+          "hi": 141,
+          "study": "16446437",
+          "feature": "EBI-2112073",
+          "type": "psi-mi:\"MI:0442\"(sufficient binding region)"
+        },
+        {
+          "kind": "binding",
+          "protein": "P10636-8",
+          "partner": "P05067",
+          "lo": 115,
+          "hi": 127,
+          "study": "16446437",
+          "feature": "EBI-2112071",
+          "type": "psi-mi:\"MI:0442\"(sufficient binding region)"
+        },
+        {
+          "kind": "binding",
+          "protein": "P10636-8",
+          "partner": "P05067",
+          "lo": 163,
+          "hi": 173,
+          "study": "16446437",
+          "feature": "EBI-2112077",
+          "type": "psi-mi:\"MI:0442\"(sufficient binding region)"
+        },
+        {
+          "kind": "binding",
+          "protein": "P10636-8",
+          "partner": "P05067",
+          "lo": 143,
+          "hi": 155,
+          "study": "16446437",
+          "feature": "EBI-2112075",
+          "type": "psi-mi:\"MI:0442\"(sufficient binding region)"
+        },
+        {
+          "kind": "binding",
+          "protein": "P10636-8",
+          "partner": "P05067",
+          "lo": 183,
+          "hi": 195,
+          "study": "16446437",
+          "feature": "EBI-2112079",
+          "type": "psi-mi:\"MI:0442\"(sufficient binding region)"
+        },
+        {
+          "kind": "binding",
+          "protein": "P10636-8",
+          "partner": "P05067",
+          "lo": 216,
+          "hi": 226,
+          "study": "16446437",
+          "feature": "EBI-2112083",
+          "type": "psi-mi:\"MI:0442\"(sufficient binding region)"
+        },
+        {
+          "kind": "binding",
+          "protein": "P10636-8",
+          "partner": "P05067",
+          "lo": 203,
+          "hi": 215,
+          "study": "16446437",
+          "feature": "EBI-2112081",
+          "type": "psi-mi:\"MI:0442\"(sufficient binding region)"
+        },
+        {
+          "kind": "binding",
+          "protein": "P10636-8",
+          "partner": "P05067",
+          "lo": 237,
+          "hi": 249,
+          "study": "16446437",
+          "feature": "EBI-2112087",
+          "type": "psi-mi:\"MI:0442\"(sufficient binding region)"
+        },
+        {
+          "kind": "binding",
+          "protein": "P10636-8",
+          "partner": "P05067",
+          "lo": 231,
+          "hi": 243,
+          "study": "16446437",
+          "feature": "EBI-2112085",
+          "type": "psi-mi:\"MI:0442\"(sufficient binding region)"
+        },
+        {
+          "kind": "binding",
+          "protein": "P10636-8",
+          "partner": "P05067",
+          "lo": 249,
+          "hi": 259,
+          "study": "16446437",
+          "feature": "EBI-2112089",
+          "type": "psi-mi:\"MI:0442\"(sufficient binding region)"
+        },
+        {
+          "kind": "binding",
+          "protein": "P10636-8",
+          "partner": "P05067",
+          "lo": 333,
+          "hi": 347,
+          "study": "16446437",
+          "feature": "EBI-2112095",
+          "type": "psi-mi:\"MI:0442\"(sufficient binding region)"
+        },
+        {
+          "kind": "binding",
+          "protein": "P10636-8",
+          "partner": "P05067",
+          "lo": 309,
+          "hi": 321,
+          "study": "16446437",
+          "feature": "EBI-2112093",
+          "type": "psi-mi:\"MI:0442\"(sufficient binding region)"
+        },
+        {
+          "kind": "binding",
+          "protein": "P10636-8",
+          "partner": "P05067",
+          "lo": 343,
+          "hi": 357,
+          "study": "16446437",
+          "feature": "EBI-2112099",
+          "type": "psi-mi:\"MI:0442\"(sufficient binding region)"
+        },
+        {
+          "kind": "binding",
+          "protein": "P10636-8",
+          "partner": "P05067",
+          "lo": 337,
+          "hi": 351,
+          "study": "16446437",
+          "feature": "EBI-2112097",
+          "type": "psi-mi:\"MI:0442\"(sufficient binding region)"
+        },
+        {
+          "kind": "binding",
+          "protein": "P10636-8",
+          "partner": "P05067",
+          "lo": 267,
+          "hi": 281,
+          "study": "16446437",
+          "feature": "EBI-2112091",
+          "type": "psi-mi:\"MI:0442\"(sufficient binding region)"
+        },
+        {
+          "kind": "binding",
+          "protein": "P05067",
+          "partner": "P10636",
+          "lo": 698,
+          "hi": 703,
+          "study": "16446437",
+          "feature": "EBI-2111989",
+          "type": "psi-mi:\"MI:0442\"(sufficient binding region)"
+        },
+        {
+          "kind": "binding",
+          "protein": "P05067",
+          "partner": "P10636",
+          "lo": 682,
+          "hi": 687,
+          "study": "16446437",
+          "feature": "EBI-2111983",
+          "type": "psi-mi:\"MI:0442\"(sufficient binding region)"
+        },
+        {
+          "kind": "binding",
+          "protein": "P05067",
+          "partner": "P10636",
+          "lo": 708,
+          "hi": 713,
+          "study": "16446437",
+          "feature": "EBI-2111991",
+          "type": "psi-mi:\"MI:0442\"(sufficient binding region)"
+        }
+      ]
+    ]
+  },
+  {
+    "path": [
+      "Q92876",
+      "P05067",
+      "P49768"
+    ],
+    "symbols": [
+      "KLK6",
+      "APP",
+      "PSEN1"
+    ],
+    "evidence": [
+      [
+        {
+          "kind": "binding",
+          "protein": "Q92876",
+          "partner": "P05067-PRO_0000000092",
+          "lo": 17,
+          "hi": 244,
+          "study": "12878203",
+          "feature": "EBI-2432338",
+          "type": "psi-mi:\"MI:0442\"(sufficient binding region)"
+        },
+        {
+          "kind": "ptm",
+          "protein": "P05067-PRO_0000000092",
+          "partner": "Q92876",
+          "lo": 16,
+          "hi": 17,
+          "study": "12878203",
+          "feature": "EBI-67105232",
+          "type": "psi-mi:\"MI:2435\"(polypeptide cleavage site)"
+        },
+        {
+          "kind": "ptm",
+          "protein": "P05067-PRO_0000000092",
+          "partner": "Q92876",
+          "lo": 5,
+          "hi": 6,
+          "study": "12878203",
+          "feature": "EBI-2432343",
+          "type": "psi-mi:\"MI:2435\"(polypeptide cleavage site)"
+        }
+      ],
+      [
+        {
+          "kind": "binding",
+          "protein": "P05067-8",
+          "partner": "P49768",
+          "lo": 1,
+          "hi": 709,
+          "study": "9223340",
+          "feature": "EBI-2010572",
+          "type": "psi-mi:\"MI:0442\"(sufficient binding region)"
+        },
+        {
+          "kind": "binding",
+          "protein": "P05067-4",
+          "partner": "P49768",
+          "lo": 620,
+          "hi": 695,
+          "study": "21115843",
+          "feature": "EBI-15895511",
+          "type": "psi-mi:\"MI:0117\"(binding-associated region)"
+        }
+      ]
+    ]
+  },
+  {
+    "path": [
+      "Q92876",
+      "P05067",
+      "P56817"
+    ],
+    "symbols": [
+      "KLK6",
+      "APP",
+      "BACE1"
+    ],
+    "evidence": [
+      [
+        {
+          "kind": "binding",
+          "protein": "Q92876",
+          "partner": "P05067-PRO_0000000092",
+          "lo": 17,
+          "hi": 244,
+          "study": "12878203",
+          "feature": "EBI-2432338",
+          "type": "psi-mi:\"MI:0442\"(sufficient binding region)"
+        },
+        {
+          "kind": "ptm",
+          "protein": "P05067-PRO_0000000092",
+          "partner": "Q92876",
+          "lo": 16,
+          "hi": 17,
+          "study": "12878203",
+          "feature": "EBI-67105232",
+          "type": "psi-mi:\"MI:2435\"(polypeptide cleavage site)"
+        },
+        {
+          "kind": "ptm",
+          "protein": "P05067-PRO_0000000092",
+          "partner": "Q92876",
+          "lo": 5,
+          "hi": 6,
+          "study": "12878203",
+          "feature": "EBI-2432343",
+          "type": "psi-mi:\"MI:2435\"(polypeptide cleavage site)"
+        }
+      ],
+      [
+        {
+          "kind": "binding",
+          "protein": "P05067",
+          "partner": "P56817",
+          "lo": 662,
+          "hi": 688,
+          "study": "22801501",
+          "feature": "EBI-6398173",
+          "type": "psi-mi:\"MI:0429\"(necessary binding region)"
+        },
+        {
+          "kind": "binding",
+          "protein": "P05067",
+          "partner": "P56817",
+          "lo": 667,
+          "hi": 676,
+          "study": "10677483",
+          "feature": "EBI-20992950",
+          "type": "psi-mi:\"MI:0442\"(sufficient binding region)"
+        },
+        {
+          "kind": "binding",
+          "protein": "P56817",
+          "partner": "P05067",
+          "lo": 14,
+          "hi": 419,
+          "study": "10677483",
+          "feature": "EBI-20992948",
+          "type": "psi-mi:\"MI:0442\"(sufficient binding region)"
+        },
+        {
+          "kind": "binding",
+          "protein": "P05067",
+          "partner": "P56817-1",
+          "lo": 651,
+          "hi": 680,
+          "study": "10531052",
+          "feature": "EBI-2432753",
+          "type": "psi-mi:\"MI:0442\"(sufficient binding region)"
+        },
+        {
+          "kind": "binding",
+          "protein": "P56817-1",
+          "partner": "P05067",
+          "lo": 1,
+          "hi": 460,
+          "study": "10531052",
+          "feature": "EBI-2433454",
+          "type": "psi-mi:\"MI:0442\"(sufficient binding region)"
+        }
+      ]
+    ]
+  }
+]

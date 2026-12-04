@@ -1,0 +1,12 @@
+{
+  "two_sided_pair_p": 0.000336519046978059,
+  "two_sided_pair_q": 0.039036209449454844,
+  "all_orders_q": 0.826659038901602,
+  "consensus_SNCA": {
+    "n": 23,
+    "APP_loss": 8,
+    "SNCA_both_loss": 9,
+    "shared_loss": 7,
+    "p": 0.0010462683096954196
+  }
+}
